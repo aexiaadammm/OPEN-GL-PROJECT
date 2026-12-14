@@ -1,0 +1,46 @@
+# hambar (Quaternius, prin Poly Pizza, CC0)
+
+newmtl DarkRed
+Ka 1.000 1.000 1.000
+Kd 0.487 0.228 0.197
+Ks 0.050 0.050 0.050
+Ke 0.000 0.000 0.000
+Ns 16
+d 1.0
+illum 2
+
+newmtl White
+Ka 1.000 1.000 1.000
+Kd 0.821 0.821 0.821
+Ks 0.050 0.050 0.050
+Ke 0.000 0.000 0.000
+Ns 16
+d 1.0
+illum 2
+
+newmtl LightRed
+Ka 1.000 1.000 1.000
+Kd 0.560 0.263 0.226
+Ks 0.050 0.050 0.050
+Ke 0.000 0.000 0.000
+Ns 16
+d 1.0
+illum 2
+
+newmtl Brown
+Ka 1.000 1.000 1.000
+Kd 0.511 0.307 0.213
+Ks 0.050 0.050 0.050
+Ke 0.000 0.000 0.000
+Ns 16
+d 1.0
+illum 2
+
+newmtl RoofBlack
+Ka 1.000 1.000 1.000
+Kd 0.311 0.311 0.311
+Ks 0.050 0.050 0.050
+Ke 0.000 0.000 0.000
+Ns 16
+d 1.0
+illum 2

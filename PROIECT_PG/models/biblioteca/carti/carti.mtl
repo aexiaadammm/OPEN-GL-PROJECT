@@ -1,0 +1,21 @@
+# carti (Poly Haven - book_encyclopedia_set_01, CC0)
+
+newmtl book_encyclopedia_set_01_cover
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.100 0.100 0.100
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/book_encyclopedia_set_01_cover_diff_1k.jpg
+
+newmtl book_encyclopedia_set_01_paper
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.100 0.100 0.100
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/book_encyclopedia_set_01_paper_diff_1k.jpg

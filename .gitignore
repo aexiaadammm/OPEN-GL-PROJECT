@@ -1,0 +1,24 @@
+# Visual Studio
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.pdb
+*.ipdb
+*.iobj
+*.obj.recipe
+*.ilk
+*.idb
+*.tlog/
+*.log
+*.exe
+
+# fisiere de lucru
+*.blend1
+Thumbs.db
+desktop.ini
+
+# dragonul (licenta Personal Use, nu se poate redistribui)
+PROIECT_PG/models/dragon/

@@ -1,0 +1,15 @@
+# lacul de sub pod: un dreptunghi orizontal la inaltimea -0.45 m
+# se vede doar unde terenul coboara sub apa (albia din vest), restul e ascuns sub iarba
+mtllib apa.mtl
+v -128.0 -0.45 46.0
+v  -78.0 -0.45 46.0
+v  -78.0 -0.45 82.0
+v -128.0 -0.45 82.0
+vt 0 0
+vt 1 0
+vt 1 1
+vt 0 1
+vn 0 1 0
+usemtl apa
+f 1/1/1 3/3/1 2/2/1
+f 1/1/1 4/4/1 3/3/1

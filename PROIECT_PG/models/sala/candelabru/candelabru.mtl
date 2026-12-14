@@ -1,0 +1,21 @@
+# candelabru (Poly Haven - brass_candleholders, CC0)
+
+newmtl brass_candleholders_03
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.100 0.100 0.100
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/brass_candleholders_03_diff_1k.jpg
+
+newmtl brass_candleholders_flame
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.100 0.100 0.100
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/brass_candleholders_flame_diff_1k.jpg

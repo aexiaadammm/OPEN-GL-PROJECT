@@ -1,0 +1,28 @@
+# tinta (Quaternius, prin Poly Pizza, CC0)
+
+newmtl White
+Ka 1.000 1.000 1.000
+Kd 0.906 0.906 0.906
+Ks 0.050 0.050 0.050
+Ke 0.000 0.000 0.000
+Ns 16
+d 1.0
+illum 2
+
+newmtl Celing
+Ka 1.000 1.000 1.000
+Kd 0.698 0.251 0.294
+Ks 0.050 0.050 0.050
+Ke 0.000 0.000 0.000
+Ns 16
+d 1.0
+illum 2
+
+newmtl DarkWood
+Ka 1.000 1.000 1.000
+Kd 0.380 0.263 0.192
+Ks 0.050 0.050 0.050
+Ke 0.000 0.000 0.000
+Ns 16
+d 1.0
+illum 2

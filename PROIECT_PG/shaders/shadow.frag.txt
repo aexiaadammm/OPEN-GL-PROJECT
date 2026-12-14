@@ -1,0 +1,6 @@
+#version 410 core
+
+// nu calculam nicio culoare: OpenGL scrie singur adancimea fiecarui pixel in harta de umbre
+void main()
+{
+}

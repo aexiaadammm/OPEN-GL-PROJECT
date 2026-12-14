@@ -1,0 +1,11 @@
+# tufis (Poly Haven - shrub_03, CC0)
+
+newmtl shrub_03
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.100 0.100 0.100
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/shrub_03.jpg

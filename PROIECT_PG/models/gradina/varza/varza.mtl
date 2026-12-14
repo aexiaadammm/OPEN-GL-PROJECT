@@ -1,0 +1,10 @@
+# varza: facut de mine in Blender (sfere turtite pe straturi), textura generata
+newmtl varza
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.150 0.150 0.150
+Ke 0.000 0.000 0.000
+Ns 24
+d 1.0
+illum 2
+map_Kd textures/varza.jpg

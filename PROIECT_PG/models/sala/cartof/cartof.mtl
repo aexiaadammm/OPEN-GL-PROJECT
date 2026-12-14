@@ -1,0 +1,11 @@
+# cartof (Poly Haven - sweet_potato, CC0)
+
+newmtl sweet_potato
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.100 0.100 0.100
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/cartof.jpg

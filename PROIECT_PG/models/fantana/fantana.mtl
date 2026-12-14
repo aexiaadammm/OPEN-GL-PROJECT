@@ -1,0 +1,31 @@
+# materiale pentru fantana.obj
+
+newmtl MI_Japanese_Wooden_Well_Roof_ui2jbif_2K
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.120 0.120 0.120
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/MI_Japanese_Wooden_Well_Roof_ui2jbif_2K.jpg
+
+newmtl MI_Old_Stone_Well_ufhoagrfa_2K
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.120 0.120 0.120
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/MI_Old_Stone_Well_ufhoagrfa_2K.jpg
+
+newmtl MI_Old_Well_Crank_ugcicbhga_2K
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.120 0.120 0.120
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/MI_Old_Well_Crank_ugcicbhga_2K.jpg

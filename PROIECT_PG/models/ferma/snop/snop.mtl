@@ -1,0 +1,10 @@
+# snop (Quaternius, prin Poly Pizza, CC0)
+
+newmtl Hay
+Ka 1.000 1.000 1.000
+Kd 0.688 0.595 0.342
+Ks 0.050 0.050 0.050
+Ke 0.000 0.000 0.000
+Ns 16
+d 1.0
+illum 2

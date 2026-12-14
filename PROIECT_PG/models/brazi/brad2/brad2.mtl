@@ -1,0 +1,20 @@
+# brad2 (Quaternius, prin Poly Pizza, CC0)
+
+newmtl Bark_NormalTree
+Ka 1.000 1.000 1.000
+Kd 0.906 0.906 0.906
+Ks 0.050 0.050 0.050
+Ke 0.000 0.000 0.000
+Ns 16
+d 1.0
+illum 2
+
+newmtl Leaves_Pine
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+map_Kd textures/Leaf_Pine_C.png
+Ks 0.050 0.050 0.050
+Ke 0.000 0.000 0.000
+Ns 16
+d 1.0
+illum 2

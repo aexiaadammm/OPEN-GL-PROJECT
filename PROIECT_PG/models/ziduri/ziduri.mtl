@@ -1,0 +1,31 @@
+# materiale pentru ziduri.obj
+
+newmtl castle_stone
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.120 0.120 0.120
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/castle_stone.jpg
+
+newmtl iron
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.350 0.350 0.350
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/iron.jpg
+
+newmtl roof_slate
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.350 0.350 0.350
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/roof_slate.jpg

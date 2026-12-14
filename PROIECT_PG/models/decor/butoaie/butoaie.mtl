@@ -1,0 +1,31 @@
+# butoaie (Poly Haven - wooden_barrels_01, CC0)
+
+newmtl wooden_barrels_01_barrel01
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.100 0.100 0.100
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/wooden_barrels_01_barrel01.jpg
+
+newmtl wooden_barrels_01_barrel02
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.100 0.100 0.100
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/wooden_barrels_01_barrel02.jpg
+
+newmtl wooden_barrels_01_pieces
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.100 0.100 0.100
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/wooden_barrels_01_pieces.jpg

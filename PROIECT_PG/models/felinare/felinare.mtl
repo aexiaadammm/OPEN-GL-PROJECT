@@ -1,0 +1,39 @@
+# materiale pentru felinare.obj
+
+newmtl flame
+Ka 1.000 1.000 1.000
+Kd 0.800 0.800 0.800
+Ks 0.120 0.120 0.120
+Ke 1.000 0.450 0.100
+Ns 32
+d 1.0
+illum 2
+
+newmtl iron
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.350 0.350 0.350
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/iron.jpg
+
+newmtl lantern_glass
+Ka 1.000 1.000 1.000
+Kd 1.000 0.700 0.350
+Ks 0.120 0.120 0.120
+Ke 1.000 0.620 0.280
+Ns 32
+d 1.0
+illum 2
+
+newmtl wood
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.120 0.120 0.120
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/wood_planks.jpg

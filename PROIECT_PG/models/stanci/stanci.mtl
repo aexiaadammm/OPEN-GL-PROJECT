@@ -1,0 +1,41 @@
+# materiale pentru stanci.obj
+
+newmtl MI_Mossy_Forest_Boulder_wc1kebr_2K
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.120 0.120 0.120
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/MI_Mossy_Forest_Boulder_wc1kebr_2K.jpg
+
+newmtl MI_Mossy_Forest_Rock_vimrfgwaw_2K
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.120 0.120 0.120
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/MI_Mossy_Forest_Rock_vimrfgwaw_2K.jpg
+
+newmtl MI_Nordic_Forest_Cliff_Large_xibjbg3_2K
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.120 0.120 0.120
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/MI_Nordic_Forest_Cliff_Large_xibjbg3_2K.jpg
+
+newmtl MI_Nordic_Forest_Cliff_Large_xibldbu_2K
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.120 0.120 0.120
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/MI_Nordic_Forest_Cliff_Large_xibldbu_2K.jpg

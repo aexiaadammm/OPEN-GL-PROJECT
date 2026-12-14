@@ -1,0 +1,60 @@
+# materiale pentru donjon.obj
+
+newmtl MI_Medieval_Modular_Door_ueoqaewdw_2K
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.120 0.120 0.120
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/MI_Medieval_Modular_Door_ueoqaewdw_2K.jpg
+
+newmtl castle_stone
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.120 0.120 0.120
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/castle_stone.jpg
+
+newmtl iron
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.350 0.350 0.350
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/iron.jpg
+
+newmtl keep_stone
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.120 0.120 0.120
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/keep_stone.jpg
+
+newmtl roof_slate
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.350 0.350 0.350
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/roof_slate.jpg
+
+newmtl window_glow
+Ka 1.000 1.000 1.000
+Kd 0.150 0.100 0.060
+Ks 0.120 0.120 0.120
+Ke 1.000 0.550 0.220
+Ns 32
+d 1.0
+illum 2

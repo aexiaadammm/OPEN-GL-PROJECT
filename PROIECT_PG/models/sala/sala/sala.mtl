@@ -1,0 +1,31 @@
+# sala de banchet facuta de mine in Blender din cutii; texturi Poly Haven (Medieval Wood, Clay Roof Tiles, Dark Wooden Planks, CC0)
+
+newmtl sala_lemn
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.100 0.100 0.100
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/sala_lemn.jpg
+
+newmtl sala_tigla
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.100 0.100 0.100
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/sala_tigla.jpg
+
+newmtl sala_scanduri
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.100 0.100 0.100
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/sala_scanduri.jpg

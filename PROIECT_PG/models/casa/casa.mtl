@@ -1,0 +1,21 @@
+# materiale pentru casa.obj (cazarma din curte, Poly Haven - Modular Fort 01, CC0)
+
+newmtl fort_trim
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.120 0.120 0.120
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/fort_trim_2k.jpg
+
+newmtl fort_wall
+Ka 1.000 1.000 1.000
+Kd 1.000 1.000 1.000
+Ks 0.120 0.120 0.120
+Ke 0.000 0.000 0.000
+Ns 32
+d 1.0
+illum 2
+map_Kd textures/fort_wall_2k.jpg

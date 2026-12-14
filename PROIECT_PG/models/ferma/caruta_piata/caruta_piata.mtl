@@ -1,0 +1,46 @@
+# caruta_piata (Quaternius, prin Poly Pizza, CC0)
+
+newmtl Wood
+Ka 1.000 1.000 1.000
+Kd 0.385 0.260 0.149
+Ks 0.050 0.050 0.050
+Ke 0.000 0.000 0.000
+Ns 16
+d 1.0
+illum 2
+
+newmtl Red
+Ka 1.000 1.000 1.000
+Kd 0.378 0.158 0.114
+Ks 0.050 0.050 0.050
+Ke 0.000 0.000 0.000
+Ns 16
+d 1.0
+illum 2
+
+newmtl Beige
+Ka 1.000 1.000 1.000
+Kd 0.621 0.605 0.466
+Ks 0.050 0.050 0.050
+Ke 0.000 0.000 0.000
+Ns 16
+d 1.0
+illum 2
+
+newmtl DarkWood
+Ka 1.000 1.000 1.000
+Kd 0.293 0.197 0.113
+Ks 0.050 0.050 0.050
+Ke 0.000 0.000 0.000
+Ns 16
+d 1.0
+illum 2
+
+newmtl Stone_Dark
+Ka 1.000 1.000 1.000
+Kd 0.387 0.418 0.463
+Ks 0.050 0.050 0.050
+Ke 0.000 0.000 0.000
+Ns 16
+d 1.0
+illum 2
