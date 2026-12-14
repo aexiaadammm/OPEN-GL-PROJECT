@@ -1,8 +1,5 @@
 # Castel medieval – OpenGL
 
-Proiect la disciplina **Prelucrare Grafică**, Universitatea Tehnică din Cluj-Napoca, anul 3 (2026).
-Autoare: **Adam Ioana Alexia**, grupa 30231.
-
 O scenă 3D cu un castel medieval și împrejurimile lui, realizată în **C++ și OpenGL 4.1**, pornind de la scheletul *Project Core* de la laborator.
 
 ![Vedere de ansamblu](imagini/ansamblu.jpg)
